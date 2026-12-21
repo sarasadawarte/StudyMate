@@ -1,0 +1,87 @@
+
+body {
+    background-color: #f4f0ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    background-color: white;
+    max-width: 550px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #663399;
+}
+
+.container > p {
+    text-align: center;
+    color: #666;
+}
+
+h2 {
+    color: #8050a8;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #c9a9e8;
+    border-radius: 6px;
+    min-width: 0;
+}
+
+button {
+    background-color: #8050a8;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #663399;
+}
+
+li {
+    background-color: #f4f0ff;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.delete-btn {
+    background-color: #d9534f;
+}
+
+#taskCount {
+    font-weight: bold;
+    color: #663399;
+}
+
+@media (max-width: 450px) {
+    .task-input {
+        flex-direction: column;
+    }
+}
